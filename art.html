@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Art Explore - ArtWeb</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+
+<body>
+  <nav>
+    <ul>
+      <li><a href="index.html">Home</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="resource.html">Resource</a></li>
+      <li><a href="art.html">Art Explore</a></li>
+    </ul>
+  </nav>
+
+  <header>
+    <h1 class="centered-text">Explore More Art!</h1>
+    <p id="intro-text">Search 470,000+ artworks from The Metropolitan Museum of Art</p>
+  </header>
+
+  <main>
+    <div class="search-container">
+      <input type="text" id="search-bar" placeholder="Search artworks, artists, styles...">
+      <button id="search-button">Search</button>
+    </div>
+
+    <div class="filter-container">
+      <label for="dept-filter">Filter by type:</label>
+      <select id="dept-filter">
+        <option value="">All Types</option>
+        <option value="11">European Paintings</option>
+        <option value="21">Modern Art</option>
+        <option value="9">Drawings & Prints</option>
+        <option value="19">Photography</option>
+        <option value="6">Asian Art</option>
+        <option value="10">Egyptian Art</option>
+        <option value="13">Greek & Roman Art</option>
+        <option value="8">Fashion & Costume</option>
+        <option value="5">African, Oceanic & Americas</option>
+      </select>
+    </div>
+
+    <p id="results-info"></p>
+    <div id="art-grid" class="art-grid">
+      <p>Loading artworks...</p>
+    </div>
+    <div id="pagination" class="pagination"></div>
+  </main>
+
+  <div id="lightbox" class="lightbox">
+    <div class="lightbox-content">
+      <button id="lightbox-close" class="lightbox-close">✕</button>
+      <img id="lightbox-img" src="" alt="">
+      <div class="lightbox-info">
+        <h3 id="lightbox-title"></h3>
+        <p id="lightbox-artist"></p>
+        <p id="lightbox-date"></p>
+        <p id="lightbox-medium"></p>
+        <a id="lightbox-link" href="" target="_blank">View on The Met →</a>
+      </div>
+    </div>
+  </div>
+</body>
+
+</html>
